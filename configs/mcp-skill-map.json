@@ -1,5 +1,5 @@
 {
-  "mcp_count": 19,
+  "mcp_count": 20,
   "mcps": {
     "Higgsfield": {
       "agent_surfaces": [
@@ -293,6 +293,22 @@
       "page": "mcps/obsidian-vault/skills.md",
       "skills": [],
       "source_url": ""
+    },
+    "openviking": {
+      "agent_surfaces": [
+        "claude",
+        "codex"
+      ],
+      "health_command": "curl -fsS --max-time 3 http://127.0.0.1:1933/health",
+      "homepage": "",
+      "install": "Use the local haszno-openviking container",
+      "owners": [
+        "haszno-labs"
+      ],
+      "package": "",
+      "page": "mcps/openviking/skills.md",
+      "skills": [],
+      "source_url": "https://github.com/haszno-labs/openviking"
     },
     "playwright": {
       "agent_surfaces": [],

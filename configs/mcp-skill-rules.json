@@ -311,6 +311,19 @@
     "package": "oh-my-codex",
     "source_url": "https://github.com/NagyVikt/oh-my-codex"
   },
+  "openviking": {
+    "agent_surfaces": [
+      "claude",
+      "codex"
+    ],
+    "expected_type": "http",
+    "health_command": "curl -fsS --max-time 3 http://127.0.0.1:1933/health",
+    "install": "Use the local haszno-openviking container",
+    "owners": [
+      "haszno-labs"
+    ],
+    "source_url": "https://github.com/haszno-labs/openviking"
+  },
   "react-grab-mcp": {
     "agent_surfaces": [
       "codex"

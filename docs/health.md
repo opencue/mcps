@@ -17,4 +17,5 @@ Hosted MCPs validate URL shape only; this script does not perform network checks
 | `omx_state` | no | yes | [link](https://github.com/NagyVikt/oh-my-codex) | 8 | `node /path/to/oh-my-codex/dist/mcp/state-server.js --help` |
 | `omx_trace` | no | yes | [link](https://github.com/NagyVikt/oh-my-codex) | 3 | `node /path/to/oh-my-codex/dist/mcp/trace-server.js --help` |
 | `omx_wiki` | no | yes | [link](https://github.com/NagyVikt/oh-my-codex) | 1 | `node /path/to/oh-my-codex/dist/mcp/wiki-server.js --help` |
+| `openviking` | yes | yes | [link](https://github.com/haszno-labs/openviking) | 0 | `curl -fsS --max-time 3 http://127.0.0.1:1933/health` |
 | `react-grab-mcp` | yes | yes | [link](https://www.npmjs.com/package/@react-grab/mcp) | 5 | `npx -y @react-grab/mcp --help` |
