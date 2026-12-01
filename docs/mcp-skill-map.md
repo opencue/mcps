@@ -19,6 +19,7 @@ Skills root: `~/Documents/soul/skills/skills`
 | `letsfg` | [link](https://github.com/LetsFG/LetsFG) | 1 | `mcps/letsfg/skills.md` |
 | `marva-blog` | - | 0 | `mcps/marva-blog/skills.md` |
 | `obsidian-vault` | - | 0 | `mcps/obsidian-vault/skills.md` |
+| `openviking` | [link](https://github.com/haszno-labs/openviking) | 0 | `mcps/openviking/skills.md` |
 | `playwright` | - | 0 | `mcps/playwright/skills.md` |
 | `polymarket-live` | - | 0 | `mcps/polymarket-live/skills.md` |
 | `react-grab-mcp` | [link](https://www.npmjs.com/package/@react-grab/mcp) | 4 | `mcps/react-grab-mcp/skills.md` |

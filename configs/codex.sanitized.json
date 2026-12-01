@@ -72,6 +72,14 @@
       "command": "~/.codex/bin/mcpvault-stdio-keepalive.mjs",
       "enabled": false
     },
+    "openviking": {
+      "url": "http://127.0.0.1:1933/mcp/",
+      "bearer_token_env_var": "OPENVIKING_API_KEY",
+      "http_headers": {
+        "X-OpenViking-Account": "haszno-dev",
+        "X-OpenViking-User": "agent"
+      }
+    },
     "polymarket-live": {
       "args": [
         "run",
