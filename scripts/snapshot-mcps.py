@@ -62,10 +62,10 @@ ENV_NAME_RE = re.compile(r"^[A-Z_][A-Z0-9_]*$")
 
 
 def is_env_reference(value: Any, key: str) -> bool:
-    """`${VAR}` / `Bearer ${VAR}` and `*_env_var` names point at env vars; they carry no secret."""
+    """`${VAR}` / `Bearer ${VAR}` and Codex `bearer_token_env_var` names point at env vars; they carry no secret."""
     if not isinstance(value, str):
         return False
-    if key.endswith("_env_var"):
+    if key == "bearer_token_env_var":
         return bool(ENV_NAME_RE.match(value))
     return bool(ENV_REF_RE.match(value))
 
