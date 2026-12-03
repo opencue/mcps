@@ -1,6 +1,6 @@
 # cue/mcps — MCP Server Registry
 
-> The MCP server configurations used by [cue](https://github.com/opencue/claude-code-skills). Each profile references servers from this registry by ID.
+> The MCP server configurations used by [cue](https://github.com/opencue/cuecards). Each profile references servers from this registry by ID.
 
 ## What's here
 
@@ -52,5 +52,14 @@ Configs are **sanitized** — no API keys, tokens, or secrets. Environment varia
 
 ## Related
 
-- [cue](https://github.com/opencue/claude-code-skills) — the profile manager that consumes this registry
-- [resources/skills](../skills/) — the skill library
+- [cue](https://github.com/opencue/cuecards) — the profile manager that consumes this registry
+- [OpenCue Skills](https://github.com/opencue/skills) — the skill library
+
+## Star History
+
+<a href="https://www.star-history.com/?repos=opencue%2Fmcps&amp;type=date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=opencue/mcps&amp;type=Date&amp;theme=dark">
+    <img alt="GitHub Star History for opencue/mcps" src="https://api.star-history.com/svg?repos=opencue/mcps&amp;type=Date">
+  </picture>
+</a>
