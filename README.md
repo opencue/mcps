@@ -54,3 +54,12 @@ Configs are **sanitized** — no API keys, tokens, or secrets. Environment varia
 
 - [cue](https://github.com/opencue/claude-code-skills) — the profile manager that consumes this registry
 - [resources/skills](../skills/) — the skill library
+
+## Star History
+
+<a href="https://github.com/opencue/mcps/stargazers">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=opencue/mcps&amp;type=Date&amp;theme=dark">
+    <img alt="GitHub Star History for opencue/mcps" src="https://api.star-history.com/svg?repos=opencue/mcps&amp;type=Date">
+  </picture>
+</a>
