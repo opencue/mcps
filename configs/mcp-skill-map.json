@@ -301,43 +301,22 @@
           "category": "medusa",
           "description": "'Use when user says \"Medusa admin\", \"admin widget\", \"custom admin page\", or \"admin form\". Required for Medusa Admin widgets, pages, forms, tables, data loading.'",
           "name": "building-admin-dashboard-customizations",
-          "reason": "prefix",
+          "reason": "category",
           "slug": "building-admin-dashboard-customizations"
-        },
-        {
-          "category": "forks",
-          "description": "Use only while working in the ffmpeg-skill project. Builds robust Python MCP (Model Context Protocol) servers with FastMCP \u2014 tool design, error contracts, event-loop-safe blocking work, subprocess/CLI wrapping, single-file vs packaged distribution, global-state-free testing, and prompt-injection awareness. Use when writing an MCP server, exposing a tool or CLI to an LLM client, debugging tool registration/packaging, or testing MCP tools.",
-          "name": "building-python-mcp-servers",
-          "reason": "prefix",
-          "slug": "building-python-mcp-servers"
         },
         {
           "category": "medusa",
           "description": "'Use when user says \"Medusa storefront\", \"call Medusa API\", \"SDK integration\", or \"React Query\". Required for storefront fetching, mutations, cache, Medusa API calls.'",
           "name": "building-storefronts",
-          "reason": "prefix",
+          "reason": "category",
           "slug": "building-storefronts"
-        },
-        {
-          "category": "forks",
-          "description": "Use only while working in the ffmpeg-skill project. Build or change the standalone review page (scripts/_review.py, `npx ffmpeg-skill review`) \u2014 the editor-style screen where a person looks at a render project and its result and composes an instruction for their agent. Covers the fixed constraints (one offline HTML file, nothing executed, no new dependency, not a contract tool), the 16:10 three-column layout, the numbering scheme every element carries (S, C, T, A, M, R, P,",
-          "name": "building-the-review-page",
-          "reason": "prefix",
-          "slug": "building-the-review-page"
         },
         {
           "category": "medusa",
           "description": "'Use when user says \"Medusa backend\", \"custom module\", \"API route\", \"workflow\", or \"data model\". Required for Medusa modules, routes, workflows, links, business logic.'",
           "name": "building-with-medusa",
-          "reason": "prefix",
+          "reason": "category",
           "slug": "building-with-medusa"
-        },
-        {
-          "category": "strapi",
-          "description": "'Use when building a Strapi v5 backend: project structure, content-types, components, dynamic zones, the Content-Type Builder, and Document Service queries in custom code.'",
-          "name": "building-with-strapi",
-          "reason": "prefix",
-          "slug": "building-with-strapi"
         },
         {
           "category": "medusa",
@@ -350,14 +329,14 @@
           "category": "medusa",
           "description": "'Use when user says \"medusa db:generate\" or \"generate migration\". Medusa migration generation: model changes, commands, review.'",
           "name": "db-generate",
-          "reason": "prefix",
+          "reason": "category",
           "slug": "db-generate"
         },
         {
           "category": "medusa",
           "description": "'Use when user says \"medusa db:migrate\" or \"run migrations\". Medusa migration apply: env checks, commands, rollback risk.'",
           "name": "db-migrate",
-          "reason": "prefix",
+          "reason": "category",
           "slug": "db-migrate"
         },
         {
