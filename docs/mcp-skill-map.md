@@ -18,6 +18,7 @@ Skills root: `~/Documents/soul/skills/skills`
 | `kroschuorder` | - | 0 | `mcps/kroschuorder/skills.md` |
 | `letsfg` | [link](https://github.com/LetsFG/LetsFG) | 1 | `mcps/letsfg/skills.md` |
 | `marva-blog` | - | 0 | `mcps/marva-blog/skills.md` |
+| `medusa` | [link](https://docs.medusajs.com/mcp) | 17 | `mcps/medusa/skills.md` |
 | `obsidian-vault` | - | 0 | `mcps/obsidian-vault/skills.md` |
 | `openviking` | [link](https://github.com/haszno-labs/openviking) | 0 | `mcps/openviking/skills.md` |
 | `playwright` | - | 0 | `mcps/playwright/skills.md` |

@@ -27,8 +27,9 @@
     "package": "",
     "source_url": "https://mcp.higgsfield.ai/mcp"
   },
-  "MedusaDocs": {
+  "medusa": {
     "agent_surfaces": [
+      "claude",
       "codex"
     ],
     "expected_type": "hosted",
@@ -37,10 +38,7 @@
     "include_skill_categories": [
       "medusa"
     ],
-    "include_skill_prefixes": [
-      "building-",
-      "db-"
-    ],
+    "include_skill_prefixes": [],
     "include_skills": [
       "creating-internal-agents",
       "medusa-reference",
