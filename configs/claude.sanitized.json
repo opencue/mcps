@@ -1,6 +1,10 @@
 {
   "server_key": "mcpServers",
   "servers": {
+    "medusa": {
+      "type": "http",
+      "url": "https://docs.medusajs.com/mcp"
+    },
     "solidcraft": {
       "command": "bash",
       "args": [

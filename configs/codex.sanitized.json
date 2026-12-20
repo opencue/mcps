@@ -1,6 +1,9 @@
 {
   "server_key": "mcp_servers",
   "servers": {
+    "medusa": {
+      "url": "https://docs.medusajs.com/mcp"
+    },
     "agv-mcp": {
       "command": "bash",
       "args": [
