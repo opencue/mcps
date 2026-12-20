@@ -4,7 +4,7 @@
 [mcp_servers.Higgsfield]
 url = "https://mcp.higgsfield.ai/mcp"
 
-[mcp_servers.MedusaDocs]
+[mcp_servers.medusa]
 url = "https://docs.medusajs.com/mcp"
 enabled = false
 

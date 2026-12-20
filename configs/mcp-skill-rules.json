@@ -27,8 +27,9 @@
     "package": "",
     "source_url": "https://mcp.higgsfield.ai/mcp"
   },
-  "MedusaDocs": {
+  "medusa": {
     "agent_surfaces": [
+      "claude",
       "codex"
     ],
     "expected_type": "hosted",

@@ -283,6 +283,163 @@
       "skills": [],
       "source_url": ""
     },
+    "medusa": {
+      "agent_surfaces": [
+        "claude",
+        "codex"
+      ],
+      "health_command": "url:https://docs.medusajs.com/mcp",
+      "homepage": "https://docs.medusajs.com",
+      "install": "hosted endpoint; no local install",
+      "owners": [
+        "Medusa"
+      ],
+      "package": "",
+      "page": "mcps/medusa/skills.md",
+      "skills": [
+        {
+          "category": "medusa",
+          "description": "'Use when user says \"Medusa admin\", \"admin widget\", \"custom admin page\", or \"admin form\". Required for Medusa Admin widgets, pages, forms, tables, data loading.'",
+          "name": "building-admin-dashboard-customizations",
+          "reason": "prefix",
+          "slug": "building-admin-dashboard-customizations"
+        },
+        {
+          "category": "forks",
+          "description": "Use only while working in the ffmpeg-skill project. Builds robust Python MCP (Model Context Protocol) servers with FastMCP \u2014 tool design, error contracts, event-loop-safe blocking work, subprocess/CLI wrapping, single-file vs packaged distribution, global-state-free testing, and prompt-injection awareness. Use when writing an MCP server, exposing a tool or CLI to an LLM client, debugging tool registration/packaging, or testing MCP tools.",
+          "name": "building-python-mcp-servers",
+          "reason": "prefix",
+          "slug": "building-python-mcp-servers"
+        },
+        {
+          "category": "medusa",
+          "description": "'Use when user says \"Medusa storefront\", \"call Medusa API\", \"SDK integration\", or \"React Query\". Required for storefront fetching, mutations, cache, Medusa API calls.'",
+          "name": "building-storefronts",
+          "reason": "prefix",
+          "slug": "building-storefronts"
+        },
+        {
+          "category": "forks",
+          "description": "Use only while working in the ffmpeg-skill project. Build or change the standalone review page (scripts/_review.py, `npx ffmpeg-skill review`) \u2014 the editor-style screen where a person looks at a render project and its result and composes an instruction for their agent. Covers the fixed constraints (one offline HTML file, nothing executed, no new dependency, not a contract tool), the 16:10 three-column layout, the numbering scheme every element carries (S, C, T, A, M, R, P,",
+          "name": "building-the-review-page",
+          "reason": "prefix",
+          "slug": "building-the-review-page"
+        },
+        {
+          "category": "medusa",
+          "description": "'Use when user says \"Medusa backend\", \"custom module\", \"API route\", \"workflow\", or \"data model\". Required for Medusa modules, routes, workflows, links, business logic.'",
+          "name": "building-with-medusa",
+          "reason": "prefix",
+          "slug": "building-with-medusa"
+        },
+        {
+          "category": "strapi",
+          "description": "'Use when building a Strapi v5 backend: project structure, content-types, components, dynamic zones, the Content-Type Builder, and Document Service queries in custom code.'",
+          "name": "building-with-strapi",
+          "reason": "prefix",
+          "slug": "building-with-strapi"
+        },
+        {
+          "category": "medusa",
+          "description": "'Use when user says \"Medusa agent\", \"admin AI agent\", \"internal agent\", or \"streamText\". Internal admin-facing AI: models, runtime tools, NDJSON routes, admin chat UI. NOT for storefront chatbots.'",
+          "name": "creating-internal-agents",
+          "reason": "explicit",
+          "slug": "creating-internal-agents"
+        },
+        {
+          "category": "medusa",
+          "description": "'Use when user says \"medusa db:generate\" or \"generate migration\". Medusa migration generation: model changes, commands, review.'",
+          "name": "db-generate",
+          "reason": "prefix",
+          "slug": "db-generate"
+        },
+        {
+          "category": "medusa",
+          "description": "'Use when user says \"medusa db:migrate\" or \"run migrations\". Medusa migration apply: env checks, commands, rollback risk.'",
+          "name": "db-migrate",
+          "reason": "prefix",
+          "slug": "db-migrate"
+        },
+        {
+          "category": "medusa",
+          "description": "'Use when user says \"publish submodule\" or \"Medusa submodule publish\". Repo state, commits, push, references, validation.'",
+          "name": "gh-submodule-publish",
+          "reason": "category",
+          "slug": "gh-submodule-publish"
+        },
+        {
+          "category": "medusa",
+          "description": "Use when user says \"Higgsfield to Medusa\", \"generate product photos\", or \"import AI product assets\". Asset generation \u2192 product mapping \u2192 import.",
+          "name": "higgsfield-to-medusa-products",
+          "reason": "category",
+          "slug": "higgsfield-to-medusa-products"
+        },
+        {
+          "category": "medusa",
+          "description": "Use when user says \"write a MARVA blog post\", \"marvahome blog\", \"publish MARVA blog\", \"generate Hungarian blog for marvahome\", \"MARVA Home cikk\", or asks to draft, author, push, or publish an SEO blog post for marvahome.com. End-to-end: Hungarian SEO+GEO authoring \u2192 marva-blog MCP push \u2192 Higgsfield thumbnail.",
+          "name": "marva-blog-author",
+          "reason": "category",
+          "slug": "marva-blog-author"
+        },
+        {
+          "category": "medusa",
+          "description": "Use when user says \"start medusa\", \"medusa local dev\", \"EADDRINUSE :::9000\", \"port collision\", or \"run multiple shops\". Starts backend + storefront across many Medusa shops with stable per-shop ports.",
+          "name": "medusa-local-dev",
+          "reason": "category",
+          "slug": "medusa-local-dev"
+        },
+        {
+          "category": "medusa",
+          "description": "'Use when user says \"Medusa workflow\", \"Medusa subscriber\", \"Medusa auth\", or \"Medusa query\", or modifies API routes, models, or backend logic. Reference for Medusa v2 backend/storefront patterns.'",
+          "name": "medusa-reference",
+          "reason": "explicit",
+          "slug": "medusa-reference"
+        },
+        {
+          "category": "medusa",
+          "description": "'Use when user says \"new Medusa shop\", \"setup Medusa store\", or \"Medusa shop scaffold\". Base template, backend, storefront, envs, deployment.'",
+          "name": "medusa-shop-setup",
+          "reason": "category",
+          "slug": "medusa-shop-setup"
+        },
+        {
+          "category": "medusa",
+          "description": "'Use when user says \"create Medusa admin\", \"new admin via API\", or \"add admin user\". API-based admin creation: auth, request, envs.'",
+          "name": "new-admin-via-api",
+          "reason": "category",
+          "slug": "new-admin-via-api"
+        },
+        {
+          "category": "medusa",
+          "description": "'Use when user says \"new Medusa user\", \"create first admin\", or \"add user\". CLI/API user creation, credentials.'",
+          "name": "new-user",
+          "reason": "explicit",
+          "slug": "new-user"
+        },
+        {
+          "category": "medusa",
+          "description": "'Use when user says \"Medusa S3\", \"provision bucket\", or \"file storage bucket\". S3 provisioning: envs, provider, access.'",
+          "name": "provision-medusa-s3-bucket",
+          "reason": "category",
+          "slug": "provision-medusa-s3-bucket"
+        },
+        {
+          "category": "medusa",
+          "description": "'Use when user says \"storefront best practices\" or \"storefront architecture\". Data fetching, UX, caching, errors.'",
+          "name": "storefront-best-practices",
+          "reason": "explicit",
+          "slug": "storefront-best-practices"
+        },
+        {
+          "category": "medusa",
+          "description": "Use when user says \"WooCommerce import\", \"migrate products\", or \"Woo to Medusa\". Extraction, mapping, assets, import.",
+          "name": "woocommerce-to-medusa-import",
+          "reason": "explicit",
+          "slug": "woocommerce-to-medusa-import"
+        }
+      ],
+      "source_url": "https://docs.medusajs.com/mcp"
+    },
     "obsidian-vault": {
       "agent_surfaces": [],
       "health_command": "",
