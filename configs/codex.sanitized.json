@@ -175,6 +175,17 @@
         "mcp",
         "serve"
       ]
+    },
+    "rea": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "rea-agents@6.4.0",
+        "mcp"
+      ],
+      "env": {
+        "HOPPER_LAUNCHER_PATH": "/opt/hopper/bin/Hopper"
+      }
     }
   },
   "source": "codex",
