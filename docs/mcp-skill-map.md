@@ -13,6 +13,7 @@ Skills root: `~/Documents/soul/skills/skills`
 | `envoult` | - | 0 | `mcps/envoult/skills.md` |
 | `gbrain` | - | 0 | `mcps/gbrain/skills.md` |
 | `gitea` | [link](https://github.com/seepine/gitea-mcp) | 2 | `mcps/gitea/skills.md` |
+| `haszno` | [link](https://github.com/haszno-labs/haszno-mcp) | 0 | `mcps/haszno/skills.md` |
 | `Higgsfield` | [link](https://mcp.higgsfield.ai/mcp) | 8 | `mcps/higgsfield/skills.md` |
 | `hostinger-api` | [link](https://github.com/hostinger/api-mcp-server) | 0 | `mcps/hostinger-api/skills.md` |
 | `kroschuorder` | - | 0 | `mcps/kroschuorder/skills.md` |

@@ -1,5 +1,5 @@
 {
-  "mcp_count": 21,
+  "mcp_count": 22,
   "mcps": {
     "Higgsfield": {
       "agent_surfaces": [
@@ -221,6 +221,22 @@
         }
       ],
       "source_url": "https://github.com/seepine/gitea-mcp"
+    },
+    "haszno": {
+      "agent_surfaces": [
+        "claude",
+        "codex"
+      ],
+      "health_command": "",
+      "homepage": "",
+      "install": "Hosted server; set HASZNO_API_TOKEN",
+      "owners": [
+        "haszno-labs"
+      ],
+      "package": "",
+      "page": "mcps/haszno/skills.md",
+      "skills": [],
+      "source_url": "https://github.com/haszno-labs/haszno-mcp"
     },
     "hostinger-api": {
       "agent_surfaces": [

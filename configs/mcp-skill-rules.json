@@ -348,5 +348,17 @@
     ],
     "package": "@react-grab/mcp",
     "source_url": "https://www.npmjs.com/package/@react-grab/mcp"
+  },
+  "haszno": {
+    "agent_surfaces": [
+      "claude",
+      "codex"
+    ],
+    "expected_type": "http",
+    "install": "Hosted server; set HASZNO_API_TOKEN",
+    "owners": [
+      "haszno-labs"
+    ],
+    "source_url": "https://github.com/haszno-labs/haszno-mcp"
   }
 }

@@ -419,6 +419,13 @@
       "env": {
         "HOPPER_LAUNCHER_PATH": "/opt/hopper/bin/Hopper"
       }
+    },
+    "haszno": {
+      "type": "http",
+      "url": "https://haszno.com/api/mcp",
+      "headers": {
+        "Authorization": "Bearer ${HASZNO_API_TOKEN}"
+      }
     }
   },
   "source": "claude",
